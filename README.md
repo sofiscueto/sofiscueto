@@ -21,8 +21,8 @@
 ## 📊 Estatísticas
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sofiscueto&show_icons=true&hide_border=true&count_private=true&bg_color=30,2e1065,1e3a8a&title_color=FACC15&icon_color=FACC15&text_color=E0E7FF&ring_color=FACC15" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiscueto&layout=compact&hide_border=true&bg_color=30,2e1065,1e3a8a&title_color=FACC15&text_color=E0E7FF" />
+    <img height="165" src="https://SEU-DOMINIO.vercel.app/api?username=sofiscueto&show_icons=true&hide_border=true&count_private=true&bg_color=30,2e1065,1e3a8a&title_color=FACC15&icon_color=FACC15&text_color=E0E7FF&ring_color=FACC15" />
+    <img height="165" src="https://SEU-DOMINIO.vercel.app/api/top-langs/?username=sofiscueto&layout=compact&hide_border=true&bg_color=30,2e1065,1e3a8a&title_color=FACC15&text_color=E0E7FF" />
 </p>
 
 ## 💬 Contato
